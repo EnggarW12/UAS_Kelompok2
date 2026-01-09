@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Warna coklat kopi -->
+    <color name="coffee_brown">#6F4E37</color>
+
+    <!-- Warna coklat lebih muda -->
+    <color name="coffee_light">#A47148</color>
+
+</resources>
